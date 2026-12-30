@@ -151,3 +151,22 @@ as an artifact, not as evidence.
 Every condition and model listed here, whatever its outcome. If the well-tuned
 model or a plane stratum gives "necessary" or "inconclusive", the title, abstract
 and conclusions are revised to match.
+
+## Amendment A1 (30 December 2026, before any revision experiment was run)
+
+Section 8 is narrowed for compute, before any run: a test on this machine put
+attribution for the well-tuned ResNet-50 at roughly 15-17 GPU hours if done in
+full. (1) Maps from the randomly initialized copy, and their rank correlation with
+the trained maps, are computed for the intact condition only. (2) For the
+well-tuned model, attribution uses seed 1 on every test image of every fold.
+SmallCNN and ResNet-18-GN keep every test image, every fold and seeds 1-3, for
+the intact and tumor-only models.
+Also clarified before any run: the inner validation split of section 5.3 is one
+fold of a 7-fold subject-grouped stratified split of the training part (about 14%
+of the training subjects, not exactly 15%).
+Control contrasts that do not ask a necessity or sufficiency question
+(shuffled-mask vs intact, union vs occluded, mask only vs occluded, head-cropped
+intact vs intact) use the same interval and the same margin, reported in neutral
+words: "equivalent within ±δ" if the interval lies inside (−δ, δ); "lower" or
+"higher" if it excludes 0 (with "by > δ" if it also excludes ∓δ); otherwise
+"inconclusive".
