@@ -1,0 +1,13 @@
+{
+  "delta": 3.0,
+  "sensitivity": [
+    2.0,
+    5.0
+  ],
+  "boot": 5000,
+  "archs": [
+    "smallcnn",
+    "resnet18-l4b"
+  ],
+  "n_contrasts": 6
+}

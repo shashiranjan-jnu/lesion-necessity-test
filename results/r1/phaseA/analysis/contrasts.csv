@@ -1,0 +1,7 @@
+model,family,contrast,condition,reference,kind,seeds,images,groups,delta_pts,ci_lo,ci_hi,ci_subject_only_lo,ci_subject_only_hi,p_boot,verdict,verdict_d2,verdict_d5,p_holm
+smallcnn,primary,occluded vs intact,occlude,intact,nec,10,3064,209,-1.8733681462140994,-4.02011217948718,0.2599774638589874,-3.4533205296935523,-0.22226226379865305,0.0896,inconclusive,inconclusive,not necessary,
+smallcnn,check,"occluded vs intact (seeds 1-3, as submitted)",occlude,intact,nec,3,3064,209,-1.3816362053959963,-4.476128846023389,1.6573542444894922,-3.2990551946493896,0.6372772487964259,0.396,inconclusive,inconclusive,not necessary,
+smallcnn,secondary,tumor only vs intact,tumor_only,intact,suf,3,3064,209,-0.5221932114882503,-5.836420659757204,5.049168570385481,-5.364093405585254,4.050361535290879,0.802,inconclusive,inconclusive,inconclusive,0.802
+resnet18-l4b,primary,occluded vs intact,occlude,intact,nec,10,3064,209,-1.3348563968668405,-3.0173632838247904,0.38900006778377694,-2.670682161938882,-0.061648331097047454,0.128,inconclusive,inconclusive,not necessary,
+resnet18-l4b,check,"occluded vs intact (seeds 1-3, as submitted)",occlude,intact,nec,3,3064,209,-0.4242819843342036,-2.7450439308690084,1.8405221838147294,-1.8145970588238487,0.9628427558539658,0.7332,not necessary,inconclusive,not necessary,
+resnet18-l4b,secondary,tumor only vs intact,tumor_only,intact,suf,3,3064,209,-5.711488250652741,-10.795697712809503,-0.47937930290871783,-10.201179384684314,-1.1752309011864432,0.0336,not sufficient,not sufficient,not sufficient,0.0336
