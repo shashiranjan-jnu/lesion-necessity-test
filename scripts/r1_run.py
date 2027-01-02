@@ -38,7 +38,9 @@ WT_CFG_PATH = os.path.join(r1.OUT, "wt_config.json")
 
 
 def wt_cfg():
-    for p in [WT_CFG_PATH] + [os.path.join(r, "wt_config.json") for r in r1.RESUME]:
+    repo = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "results", "r1", "wt_config.json")     # committed after phase S
+    for p in [WT_CFG_PATH] + [os.path.join(r, "wt_config.json") for r in r1.RESUME] + [repo]:
         if os.path.exists(p):
             return json.load(open(p))["config"]
     sys.exit("wt_config.json not found: run phase S first (or attach its output)")
